@@ -1,41 +1,17 @@
-### Welcome to my Github Profile!
+# Hi, I'm David Wong
 
-## About me
-Hello! My name is David Wong and I'm a senior at Pomona College majoring in CS and minoring in Math.
+I'm a data analyst at PwC in Silicon Valley, working in revenue automation within DAT Tech & Data. I studied computer science at Pomona College, class of 2025.
 
-I began coding my freshman year in college and am proficient in coding in Java, Python, and R. I am currently learning C
+My work includes revenue models, data validation, Python workflows, and AI-assisted automation. Outside of work, I enjoy photography and golf.
 
-Some things I like to do aside from coding consist of playing competitive golf, reading Webtoons, and playing games with friends!
+[Portfolio](https://dmwong25.github.io/) · [LinkedIn](https://www.linkedin.com/in/davidwongg/) · [Email](mailto:davidmwong2021@gmail.com)
 
-## What I do
+## Tools
 
-Programming Languages: Java, Python, R, SQL, C, JavaScript
+Python · SQL · JavaScript · React · Flask · Power BI · Docker
 
-Areas of Interest: NPL, Machine Learning, Statistics, Game Design, Full Stack, Data Science
+## Selected projects
 
-## Projects
-
-TBD
- 
-## Get in Touch
-
-Email: dmwa2021@mymail.pomona.edu
-
-Linkedln: https://www.linkedin.com/in/davidwongg/
-
-
-
-<!--
-**dmwong25/dmwong25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [P-5C Events](https://github.com/dmwong25/p-5cevents) — Campus event discovery for the Claremont Colleges, with a React front end, Flask API, PostgreSQL, and Docker.
+- [Advent of Code 2024](https://github.com/dmwong25/AOC2024) — My Advent of Code 2024 repository.
+- [Personal portfolio](https://github.com/dmwong25/dmwong25.github.io) — My website featuring work, software projects, and photography. [Visit the site](https://dmwong25.github.io/).
